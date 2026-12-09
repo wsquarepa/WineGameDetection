@@ -40,7 +40,7 @@ export default definePlugin({
             // entries out of all of them.
             find: '"Running Non-Games Changed"',
             replacement: {
-                match: /(totalFromNative:\i,entries:\i\},\i=)(\i);/,
+                match: /(totalFromNative:\i,entries:\i\.debugEntries\},\i=)(\i\.games);/,
                 replace: "$1$self.filterDetected($2);",
             },
         },

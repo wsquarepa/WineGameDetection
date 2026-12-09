@@ -46,7 +46,7 @@ Renderer only; there is no `native.ts`.
 - **`index.ts`** holds the single webpack patch. In `RunningGameStore`'s
   `setObservedGamesCallback` handler, the entries that survive Discord's own
   non-game, observed-app (OBS, Spotify) and blocklist checks are assigned to the
-  store's running-games list (`e=o;` in the minified source, anchored on
+  store's running-games list (`e=r.games;` in the minified source, anchored on
   `totalFromNative:...,entries:...}`). The patch routes that list through
   `filterDetected`. Every consumer (`getVisibleGame`, `ActivityTrackingStore`
   sessions, `gamesSeen` / Registered Games) derives from that internal list, so
